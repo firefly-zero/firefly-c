@@ -8,7 +8,7 @@ BOOT void boot()
     // You can see it when running `firefly_cli build`.
     // You could also use `get_file_size` to detect the file size
     // in runtime but that requires using an allocator.
-    const size_t fileSize = 97;
+    const size_t fileSize = 184;
     char head[fileSize];
     Buffer buf = {.head = head, .size = fileSize};
     image = load_file("img", buf);

@@ -230,19 +230,17 @@ typedef enum DPad4 DPad4;
 struct Buttons
 {
     /// @brief South. The bottom button, like A on the X-Box controller.
-    /// @details Typically used for confirmation, main action, jump, etc.
+    /// @details Typically used for jump, crawl.
     bool s;
     /// @brief East. The right button, like B on the X-Box controller.
-    /// @details Typically used for cancellation, going to previous screen, etc.
+    /// @details Typically used for attack, accept, ok, select, interact, next list item.
     bool e;
     /// @brief West. The left button, like X on the X-Box controller.
-    /// @details Typically used for attack.
+    /// @details Typically used for cancel, back, exit, previous list item.
     bool w;
     /// @brief North. The top button, like Y on the X-Box controller.
-    /// @details Typically used for a secondary action, like charged attack.
+    /// @details Typically used for alt attack, open inventory, open map, open in-game menu.
     bool n;
-    /// @brief The menu button, almost always handled by the runtime.
-    bool menu;
 };
 typedef struct Buttons Buttons;
 

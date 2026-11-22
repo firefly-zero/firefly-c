@@ -276,8 +276,7 @@ Buttons read_buttons(Peer peer)
         .s = (raw & 0b1) != 0,
         .e = (raw & 0b10) != 0,
         .w = (raw & 0b100) != 0,
-        .n = (raw & 0b1000) != 0,
-        .menu = (raw & 0b10000) != 0};
+        .n = (raw & 0b1000) != 0};
     return buttons;
 }
 
