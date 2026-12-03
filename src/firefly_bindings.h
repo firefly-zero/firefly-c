@@ -21,6 +21,12 @@ void _ffb_flip_y();
 WASM_IMPORT("graphics", "set_color")
 void _ffb_set_color(int32_t c, int32_t r, int32_t g, int32_t b);
 
+WASM_IMPORT("graphics", "replace_color")
+void _ffb_replace_color(int32_t c1, int32_t c2);
+
+WASM_IMPORT("graphics", "swap_colors")
+void _ffb_swap_colors(int32_t c1, int32_t c2);
+
 WASM_IMPORT("graphics", "draw_point")
 void _ffb_draw_point(int32_t x, int32_t y, int32_t c);
 

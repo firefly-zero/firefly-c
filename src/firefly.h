@@ -471,6 +471,8 @@ void clear_screen(Color c);
 void flip_x();
 void flip_y();
 void set_color(Color c, RGB v);
+void replace_color(Color c1, Color c2);
+void swap_colors(Color c1, Color c2);
 void draw_point(Point p, Color c);
 void draw_line(Point a, Point b, LineStyle s);
 void draw_rect(Point p, Size b, Style s);

@@ -117,6 +117,24 @@ void set_color(Color c, RGB v)
     _ffb_set_color(c, v.r, v.g, v.b);
 }
 
+/// @brief Replace a color on the screen/canvas with another color.
+///
+/// @details Only affects pixels currently present on the screen.
+/// Does not affect future drawing operations or the color palette.
+void replace_color(Color c1, Color c2)
+{
+    _ffb_replace_color(c1, c2);
+}
+
+/// @brief Swap two colors on the screen/canvas.
+///
+/// @details Only affects pixels currently present on the screen.
+/// Does not affect future drawing operations or the color palette.
+void swap_colors(Color c1, Color c2)
+{
+    _ffb_swap_colors(c1, c2);
+}
+
 /// @brief Set a single point (1 pixel is scaling is 1) on the frame.
 void draw_point(Point p, Color c)
 {
